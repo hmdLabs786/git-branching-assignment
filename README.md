@@ -1,1 +1,1 @@
-Different line from main branch
+Resolved line: combined changes from main and feature branch
